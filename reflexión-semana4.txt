@@ -1,0 +1,10 @@
+Por qué es importante que las comunidades o iniciativas ciudadanas puedan construir herramientas tecnológicas propias utilizando tecnologías abiertas como Node.js
+
+- No dependes de ninguna empresa ni hay que pagar nada: Como Node.js es gratis y libre, la comunidad puede armar su propia app sin tener que pagarle licencias caras a nadie ni depender de que WhatsApp o Facebook cambien las reglas y nos dañen el grupo. 
+La plataforma es del barrio y de nadie más.
+
+- Se hace exactamente a la medida de la gente: Las apps normales son muy generales, pero cada comunidad tiene problemas diferentes. 
+Al programar con Node.js, se puede meter al código justo lo que se necesita, por ejemplo, un botón para reportar que el camión de la basura no pasó o una alerta para los mayores del sector.
+
+- Cualquiera del barrio puede ayudar a mejorarla: JavaScript es el lenguaje más conocido, así que cualquier muchacho o muchacha de la comunidad que esté aprendiendo a programar puede meterse al código, meterle mejoras y mantener la app viva. 
+Así el conocimiento se queda con nosotros y sirve para que la gente joven aprenda tecnología real.
